@@ -1,0 +1,13 @@
+The CortexFlow AI platform uses a modular architecture designed for building scalable multi-agent systems.
+
+The architecture is divided into several layers.
+
+The first layer is the Agent Reasoning Layer. This layer contains planning agents that break down complex goals into smaller executable tasks. These agents rely on chain-of-thought reasoning and self-reflection to improve task execution accuracy.
+
+The second layer is the Knowledge Retrieval Layer. This layer uses vector databases to retrieve contextual information relevant to user queries. The system stores document embeddings in a semantic search index which allows the platform to retrieve the most relevant knowledge chunks during inference.
+
+The third layer is the Tool Execution Layer. Agents can interact with external tools such as SQL databases, web APIs, Python execution environments, and analytics engines. This allows the AI system to perform actions beyond simple text generation.
+
+The fourth layer is the Memory Layer. The platform stores both short-term conversation context and long-term historical interactions. This enables agents to learn from previous sessions and maintain continuity across conversations.
+
+Together these layers form a scalable AI system capable of supporting enterprise workloads.

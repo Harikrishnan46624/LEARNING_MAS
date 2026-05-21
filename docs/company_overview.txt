@@ -1,0 +1,16 @@
+AuroraMind Technologies is an AI infrastructure company that builds enterprise-grade agentic AI platforms for automation, research, and decision intelligence.
+
+The company focuses on building multi-agent systems that combine large language models, tool execution frameworks, vector search systems, and distributed orchestration.
+
+AuroraMind's core platform is called "CortexFlow", which allows enterprises to deploy autonomous AI agents capable of planning tasks, retrieving knowledge, interacting with APIs, and generating insights from internal company data.
+
+The platform architecture is built around four core components:
+
+1. Agent Orchestration Engine
+2. Knowledge Retrieval System
+3. Tool Execution Layer
+4. Memory and Context Infrastructure
+
+AuroraMind products are designed for industries such as finance, healthcare, logistics, and enterprise software development.
+
+The company's mission is to enable organizations to build autonomous AI systems that can augment human decision making at scale.

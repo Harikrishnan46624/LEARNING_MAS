@@ -1,0 +1,15 @@
+AuroraMind uses a hierarchical multi-agent architecture to coordinate complex workflows.
+
+The system consists of several specialized agents that collaborate to complete tasks.
+
+The Manager Agent is responsible for planning and task decomposition. It analyzes the user request and generates a structured execution plan.
+
+The Research Agent is responsible for retrieving knowledge from internal vector databases and document repositories. This agent performs semantic search using embeddings and provides contextual information to other agents.
+
+The Tool Agent executes external actions. It can query SQL databases, call APIs, run Python scripts, or interact with enterprise systems.
+
+The Writer Agent synthesizes the outputs of other agents and generates a coherent final response.
+
+In advanced workflows, the system also includes a Reflection Agent that evaluates responses for correctness and improves them if necessary.
+
+This modular agent design allows the system to scale and adapt to different enterprise use cases.

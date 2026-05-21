@@ -1,0 +1,17 @@
+AuroraMind maintains a distributed data ingestion pipeline that continuously feeds the knowledge retrieval system.
+
+Data sources include internal documentation, engineering design documents, customer interaction logs, analytics dashboards, and product manuals.
+
+The ingestion pipeline performs several steps.
+
+First, documents are collected from various storage systems such as cloud object storage and document management systems.
+
+Second, the documents are cleaned and normalized to remove formatting artifacts and redundant text.
+
+Third, the documents are split into smaller semantic chunks so that retrieval systems can identify relevant information more precisely.
+
+Fourth, embeddings are generated for each chunk using a transformer-based embedding model.
+
+Finally, the embeddings and metadata are stored in a vector database that supports semantic similarity search.
+
+This pipeline ensures that the AI agents always have access to the most recent organizational knowledge.

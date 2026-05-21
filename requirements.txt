@@ -1,0 +1,17 @@
+langchain
+langgraph
+langsmith
+openai
+chromadb
+pymysql
+sqlalchemy
+tiktoken
+python-dotenv
+faiss-cpu
+pandas
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-core
+langchain-openai
+cryptography
